@@ -20,7 +20,7 @@ The proposed algorithm follows a minimalist and computationally efficient path:
 
 * **Grayscale Conversion:** Reducing the 3-channel (RGB) data to a single intensity channel to simplify calculations.
 * **Mean Pixel Calculation:** Calculating the average brightness of the current frame ($\mu_{current}$).
-* **Sliding Window Averaging:** Computing the historical average of the last $n$ frames (window size $= 255$) to establish a dynamic baseline:
+* **Frame Averaging:** Computing the historical average of the last $n$ frames (window size $= 255$) to establish a dynamic baseline:
 
 $$\bar{\mu}_{window} = \frac{1}{n} \sum_{i=1}^{n} \mu_i$$
 
